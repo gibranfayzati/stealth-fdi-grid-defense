@@ -1,0 +1,6 @@
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+pandapower>=3.0,<4.0

@@ -1,0 +1,16 @@
+{
+  "dataset": "Ruan et al. FDI 30-bus (GitHub split ZIP)",
+  "normal_snapshots": 231201,
+  "attack_snapshots": 30000,
+  "auc_ml_temporal_block_test": 0.9900583405019471,
+  "auc_single_feature": {
+    "vm_dev_max": 0.8880395290981644,
+    "vm_dev_q95": 0.9088984716034787,
+    "vm_dev_mean": 0.9115635940145679,
+    "va_dev_max": 0.5083573517939155,
+    "va_dev_q95": 0.5268885669019894,
+    "va_dev_mean": 0.7241229837773068,
+    "lap_vm": 0.8903743362023807,
+    "lap_va": 0.6931488036024087
+  }
+}

@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+data/external/
+outputs/features_smoke.csv
